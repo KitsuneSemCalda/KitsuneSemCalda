@@ -87,8 +87,8 @@ describe("KitsuneSemCalda", {
 | [**Cest**](https://github.com/KitsuneSemCalda/Cest) | Objective-C | Header-only testing framework for C, C++, Objective-C, and Objective-C++, with expressive assertions and test hooks. |
 | [**gh-cleaner**](https://github.com/KitsuneSemCalda/gh-cleaner) | Go | Interactive Go CLI to review and delete GitHub repositories, with dry-run mode and Bayesian ranking from local decisions. |
 | [**Dotfiles**](https://github.com/KitsuneSemCalda/Dotfiles) | Python | Personal dotfiles for Omarchy (Hyprland) and Windows 11, plus a library of AI coding-agent skills. Copy-based, idempotent installers with CI. |
+| [**ForgeExten**](https://github.com/KitsuneSemCalda/ForgeExten) | Xmake | — |
 | [**GoDB**](https://github.com/KitsuneSemCalda/GoDB) | — | — |
-| [**Dareu-EK75-OpenRGB-Compat**](https://github.com/KitsuneSemCalda/Dareu-EK75-OpenRGB-Compat) | C++ | OpenRGB support for the Dareu EK75 keyboard over USB and its 2.4 GHz receiver, with protocol notes and hardware-free tests. |
 <!-- TOP_STARS:END -->
 
 </details>
