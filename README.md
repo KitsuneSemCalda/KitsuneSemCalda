@@ -8,14 +8,16 @@ I build tools for Linux and software development, from keyboard hardware support
 
 | Project | What I built | Explore |
 |---|---|---|
+| [OmaStore](https://github.com/KitsuneForgering/OmaStore) | An app store for Omarchy that installs and updates Linux apps from their GitHub releases, without sudo. | [Install and use](https://github.com/KitsuneForgering/OmaStore#install) |
 | [Dareu EK75 + OpenRGB](https://github.com/KitsuneSemCalda/Dareu-EK75-OpenRGB-Compat) | Keyboard lighting support over USB and a wireless receiver, with protocol research and tests that run without the hardware. | [Protocol notes](https://github.com/KitsuneSemCalda/Dareu-EK75-OpenRGB-Compat/blob/master/docs/RESEARCH.md) |
-| [Feader RSS](https://github.com/KitsuneSemCalda/Feader-RSS) | An RSS reader for Omarchy with a Go backend, SQLite storage, full-text search, and backup/restore. | [Screenshots and installation](https://github.com/KitsuneSemCalda/Feader-RSS#readme) |
+| [Feader RSS](https://github.com/KitsuneForgering/Feader-RSS) | An RSS reader for Omarchy with a Go backend, SQLite storage, full-text search, and backup/restore. | [Screenshots and installation](https://github.com/KitsuneForgering/Feader-RSS#readme) |
 | [Cest](https://github.com/KitsuneSemCalda/Cest) | A header-only testing framework for C and related languages, also used by the Dareu controller tests. | [Quick start](https://github.com/KitsuneSemCalda/Cest#quick-start) |
+
+More Omarchy projects at [KitsuneForgering](https://github.com/KitsuneForgering).
 
 ## Around my desktop
 
-- [iae](https://github.com/KitsuneSemCalda/iae): editor, coding agent, shell, and git in a tmux workspace that adapts to terminal size.
-- [Sword Art Omarchy](https://github.com/KitsuneSemCalda/omarchy-sword-art-theme): an Omarchy theme inspired by Aincrad, with screenshots and installation instructions.
+- [Sword Art Omarchy](https://github.com/KitsuneForgering/omarchy-sword-art-theme): an Omarchy theme inspired by Aincrad, with screenshots and installation instructions.
 - [Dotfiles](https://github.com/KitsuneSemCalda/Dotfiles): my Linux and Windows setup, tested installers, and a library of coding-agent skills.
 
 <details>
@@ -69,16 +71,6 @@ describe("KitsuneSemCalda", {
 
 </details>
 
-<details>
-<summary>GitHub statistics</summary>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KitsuneSemCalda&show_icons=true&hide_border=true&bg_color=00000000&text_color=c3d6dd&icon_color=4f8dff&title_color=3ee8ff" width="410" alt="GitHub activity statistics">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KitsuneSemCalda&layout=compact&hide_border=true&bg_color=00000000&text_color=c3d6dd&title_color=3ee8ff" width="330" alt="Languages across my GitHub repositories">
-</div>
-
----
-
 ### ⭐ Most Starred
 
 <!-- TOP_STARS:START -->
@@ -91,7 +83,6 @@ describe("KitsuneSemCalda", {
 | [**GoDB**](https://github.com/KitsuneSemCalda/GoDB) | — | — |
 <!-- TOP_STARS:END -->
 
-</details>
 
 ### 🤝 Selected merged contributions
 

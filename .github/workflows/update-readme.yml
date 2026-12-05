@@ -20,9 +20,9 @@ jobs:
         run: |
           result=$(gh api graphql -f query='
             query {
-              user(login: "KitsuneSemCalda") {
-                repositories(first: 10, ownerAffiliations: OWNER, isFork: false, orderBy: {field: STARGAZERS, direction: DESC}) {
-                  nodes {
+              search(type: REPOSITORY, first: 10, query: "user:KitsuneSemCalda org:KitsuneForgering is:public fork:false sort:stars-desc") {
+                nodes {
+                  ... on Repository {
                     name
                     description
                     primaryLanguage { name }
@@ -53,7 +53,7 @@ jobs:
             lang=$(echo "$node" | jq -r '.primaryLanguage.name // "—"')
             url=$(echo "$node" | jq -r '.url')
             stars_rows+="| [**$name**]($url) | $lang | $desc |\n"
-          done < <(echo "$GH_DATA" | jq -c '.data.user.repositories.nodes[] | select(.name != "KitsuneSemCalda")' | head -n 5)
+          done < <(echo "$GH_DATA" | jq -c '.data.search.nodes[] | select(.name != "KitsuneSemCalda" and .name != ".github")' | head -n 5)
 
           stars_rows="${stars_rows:-| — | — | No starred repositories yet |\n}"
           stars_table="| Project | Lang | Description |\n|---|---|---|\n${stars_rows}"
