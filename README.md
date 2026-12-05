@@ -76,11 +76,11 @@ describe("KitsuneSemCalda", {
 <!-- TOP_STARS:START -->
 | Project | Lang | Description |
 |---|---|---|
+| [**OmaStore**](https://github.com/KitsuneForgering/OmaStore) | Go | App store for Omarchy: discover, install and update standalone Linux apps from their GitHub releases, without sudo. |
+| [**omarchy-sword-art-theme**](https://github.com/KitsuneForgering/omarchy-sword-art-theme) | Python | An Omarchy theme inspired by Season 1 of Sword Art Online — carbon-black Aincrad system windows with a cyan 'Link Start' glow |
 | [**Cest**](https://github.com/KitsuneSemCalda/Cest) | Objective-C | Header-only testing framework for C, C++, Objective-C, and Objective-C++, with expressive assertions and test hooks. |
 | [**gh-cleaner**](https://github.com/KitsuneSemCalda/gh-cleaner) | Go | Interactive Go CLI to review and delete GitHub repositories, with dry-run mode and Bayesian ranking from local decisions. |
 | [**Dotfiles**](https://github.com/KitsuneSemCalda/Dotfiles) | Python | Personal dotfiles for Omarchy (Hyprland) and Windows 11, plus a library of AI coding-agent skills. Copy-based, idempotent installers with CI. |
-| [**ForgeExten**](https://github.com/KitsuneSemCalda/ForgeExten) | Xmake | — |
-| [**GoDB**](https://github.com/KitsuneSemCalda/GoDB) | — | — |
 <!-- TOP_STARS:END -->
 
 
